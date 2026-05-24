@@ -1,0 +1,22 @@
+@import url("https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap");
+
+@import "tailwindcss";
+
+@plugin "@tailwindcss/forms";
+
+@theme {
+	--color-mybca-bg-50-dark: #0a101d;
+	--color-mybca-bg-100-dark: #141d31;
+	--color-mybca-bg-200-dark: #1c263c;
+	--color-mybca-bg-50-light: #fffef0;
+	--color-mybca-bg-100-light: #f4efde;
+	--color-mybca-bg-200-light: #e1dac4;
+	--color-mybca-accent: #f3ca40;
+	--color-mybca-accent-muted: #efe2b5;
+	--color-mybca-accent-muted-dark: #5f4f18;
+	--font-serif: "Lora", ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+	--font-sans:
+		"DM Sans", ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji",
+		"Segoe UI Symbol", "Noto Color Emoji";
+}
