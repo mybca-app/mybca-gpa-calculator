@@ -19,6 +19,6 @@ export interface GradeEntry {
 	id: string;
 	courseName: string;
 	coursePeriodsPerWeek: 1 | 2 | 3 | 4 | 5;
-	courseTrimesters: 1 | 2 | 3;
+	courseTrimesters: 1 | 2 | 3 | 1.5;
 	grade: Grade;
 }

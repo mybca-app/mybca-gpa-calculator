@@ -52,7 +52,9 @@
 				? "Full year"
 				: grade.courseTrimesters === 2
 					? "Two trimesters"
-					: "One trimester"}
+					: grade.courseTrimesters === 1.5
+						? "One semester"
+						: "One trimester"}
 		</p>
 	</div>
 	<div class="text-end">

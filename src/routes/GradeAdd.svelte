@@ -2,7 +2,7 @@
 	import type { Grade, GradeEntry } from "$lib/types";
 
 	let courseName: string = $state("");
-	let courseTrimesters: "1" | "2" | "3" | "" = $state("");
+	let courseTrimesters: "1" | "2" | "3" | "1.5" | "" = $state("");
 	let coursePeriodsPerWeek: "1" | "2" | "3" | "4" | "5" | "" = $state("");
 	let grade: Grade | "" = $state("");
 
@@ -18,7 +18,7 @@
 			const gradeEntry = {
 				id: crypto.randomUUID(),
 				courseName: courseName,
-				courseTrimesters: parseInt(courseTrimesters) as 1 | 2 | 3,
+				courseTrimesters: parseFloat(courseTrimesters) as 1 | 2 | 3 | 1.5,
 				coursePeriodsPerWeek: parseInt(coursePeriodsPerWeek) as 1 | 2 | 3 | 4 | 5,
 				grade: grade as Grade
 			};
@@ -55,9 +55,10 @@
 					bind:value={courseTrimesters}
 					required
 				>
-					<option value="1">1</option>
-					<option value="2">2</option>
-					<option value="3">3</option>
+					<option value="1">1 trimester</option>
+					<option value="1.5">1 semester</option>
+					<option value="2">2 trimesters</option>
+					<option value="3">Full year</option>
 				</select>
 			</div>
 			<div>
